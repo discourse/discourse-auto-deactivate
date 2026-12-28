@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 # name: discourse-auto-deactivate
-# about: Automatically deactivates inactive users so that they need to recomfirm their email in order to login in again
+# about: Automatically deactivates inactive users so that they need to reconfirm their email in order to login again
 # version: 0.0.1
 # authors: David Taylor, Blake Erickson
 # url: https://github.com/discourse/discourse-auto-deactivate
